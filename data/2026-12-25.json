@@ -9044,7 +9044,7 @@
         "timestamp": "2026-12-25T15:07:32.055776"
       }
     ],
-    "current_status": "送醫中",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -9061,6 +9061,10 @@
       {
         "status": "送醫中",
         "timestamp": "2026-12-25T15:27:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T15:31:00"
       }
     ]
   },
@@ -9338,11 +9342,15 @@
         "timestamp": "2026-12-25T15:26:35.845998"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已到達",
     "status_history": [
       {
         "status": "已出動",
         "timestamp": "2026-12-25T15:26:35.845998"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:30:00"
       }
     ]
   },
@@ -9405,11 +9413,57 @@
         "timestamp": "2026-12-25T15:29:31.487968"
       }
     ],
-    "current_status": "已派遣",
+    "current_status": "已出動",
     "status_history": [
       {
         "status": "已派遣",
         "timestamp": "2026-12-25T15:29:31.487968"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:31:00"
+      }
+    ]
+  },
+  "1b3bd80144bd6a45572dc218085b4809": {
+    "time": "2026/12/25 15:30:21",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T15:31:31.306705"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T15:31:31.306705"
+      }
+    ]
+  },
+  "0d4ae8707d53681aec19f6af8a7f14ec": {
+    "time": "2026/12/25 15:29:59",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前鎮區",
+    "units": "瑞隆分隊",
+    "current_units": "瑞隆分隊",
+    "units_history": [
+      {
+        "units": "瑞隆分隊",
+        "timestamp": "2026-12-25T15:31:31.306705"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:31:31.306705"
       }
     ]
   }
