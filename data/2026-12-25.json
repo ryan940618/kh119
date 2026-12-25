@@ -8941,7 +8941,7 @@
         "timestamp": "2026-12-25T14:55:32.032990"
       }
     ],
-    "current_status": "送醫中",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -8958,6 +8958,10 @@
       {
         "status": "送醫中",
         "timestamp": "2026-12-25T15:26:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T15:32:00"
       }
     ]
   },
@@ -8974,7 +8978,7 @@
         "timestamp": "2026-12-25T14:56:31.937074"
       }
     ],
-    "current_status": "送醫中",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -8991,6 +8995,10 @@
       {
         "status": "送醫中",
         "timestamp": "2026-12-25T15:26:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T15:33:00"
       }
     ]
   },
@@ -9234,7 +9242,7 @@
         "timestamp": "2026-12-25T15:10:32.604366"
       }
     ],
-    "current_status": "已到達",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -9247,6 +9255,14 @@
       {
         "status": "已到達",
         "timestamp": "2026-12-25T15:19:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T15:32:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T15:38:00"
       }
     ]
   },
@@ -9263,7 +9279,7 @@
         "timestamp": "2026-12-25T15:15:32.148904"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已到達",
     "status_history": [
       {
         "status": "已派遣",
@@ -9272,6 +9288,10 @@
       {
         "status": "已出動",
         "timestamp": "2026-12-25T15:16:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:32:00"
       }
     ]
   },
@@ -9288,7 +9308,7 @@
         "timestamp": "2026-12-25T15:17:32.040456"
       }
     ],
-    "current_status": "已到達",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -9301,6 +9321,14 @@
       {
         "status": "已到達",
         "timestamp": "2026-12-25T15:26:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T15:55:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T15:59:00"
       }
     ]
   },
@@ -9342,7 +9370,7 @@
         "timestamp": "2026-12-25T15:26:35.845998"
       }
     ],
-    "current_status": "已到達",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已出動",
@@ -9351,6 +9379,14 @@
       {
         "status": "已到達",
         "timestamp": "2026-12-25T15:30:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T15:55:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:21:00"
       }
     ]
   },
@@ -9367,7 +9403,7 @@
         "timestamp": "2026-12-25T15:26:35.845998"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -9376,6 +9412,18 @@
       {
         "status": "已出動",
         "timestamp": "2026-12-25T15:29:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:34:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T15:41:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T15:46:00"
       }
     ]
   },
@@ -9392,11 +9440,15 @@
         "timestamp": "2026-12-25T15:26:35.845998"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已到達",
     "status_history": [
       {
         "status": "已出動",
         "timestamp": "2026-12-25T15:26:35.845998"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:32:00"
       }
     ]
   },
@@ -9413,7 +9465,7 @@
         "timestamp": "2026-12-25T15:29:31.487968"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已到達",
     "status_history": [
       {
         "status": "已派遣",
@@ -9422,6 +9474,10 @@
       {
         "status": "已出動",
         "timestamp": "2026-12-25T15:31:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:35:00"
       }
     ]
   },
@@ -9438,11 +9494,27 @@
         "timestamp": "2026-12-25T15:31:31.306705"
       }
     ],
-    "current_status": "已派遣",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
         "timestamp": "2026-12-25T15:31:31.306705"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:33:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:39:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T15:48:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T15:51:00"
       }
     ]
   },
@@ -9464,6 +9536,5346 @@
       {
         "status": "已出動",
         "timestamp": "2026-12-25T15:31:31.306705"
+      }
+    ]
+  },
+  "09516aba1f943ac828399daff9d6a4e0": {
+    "time": "2026/12/25 15:32:47",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市美濃區",
+    "units": "美濃分隊",
+    "current_units": "美濃分隊",
+    "units_history": [
+      {
+        "units": "美濃分隊",
+        "timestamp": "2026-12-25T15:33:31.441799"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T15:33:31.441799"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:34:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:41:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T15:53:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:00:00"
+      }
+    ]
+  },
+  "3c01558eb147caee321960ab4ce5d9ee": {
+    "time": "2026/12/25 15:34:08",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市大社區",
+    "units": "後勁分隊",
+    "current_units": "後勁分隊",
+    "units_history": [
+      {
+        "units": "後勁分隊",
+        "timestamp": "2026-12-25T15:35:31.441671"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:35:31.441671"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:44:00"
+      }
+    ]
+  },
+  "1712cc3d8e2ae405384679d41d4ea997": {
+    "time": "2026/12/25 15:43:56",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T15:44:31.319846"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T15:44:31.319846"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:45:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:48:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T15:57:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:05:00"
+      }
+    ]
+  },
+  "e7d613beb38d973fb62d8473ae55d844": {
+    "time": "2026/12/25 15:49:56",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T15:51:31.377810"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T15:51:31.377810"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:52:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:55:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:17:00"
+      }
+    ]
+  },
+  "a11de7d40a4f17c61c0145ec6c1a904c": {
+    "time": "2026/12/25 15:48:48",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市楠梓區學專路",
+    "units": "右昌分隊",
+    "current_units": "右昌分隊",
+    "units_history": [
+      {
+        "units": "後勁分隊",
+        "timestamp": "2026-12-25T15:51:31.377810"
+      },
+      {
+        "units": "右昌分隊",
+        "timestamp": "2026-12-25T15:52:00"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T15:51:31.377810"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:53:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:00:00"
+      }
+    ]
+  },
+  "f66f3ffc877d5f394b158d4e5ccfaa26": {
+    "time": "2026/12/25 15:53:50",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "前金分隊",
+    "current_units": "前金分隊",
+    "units_history": [
+      {
+        "units": "前金分隊",
+        "timestamp": "2026-12-25T15:54:31.545743"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T15:54:31.545743"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:55:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:01:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:22:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:24:00"
+      }
+    ]
+  },
+  "c4eb0da28cf19515fc00c31536c7d46f": {
+    "time": "2026/12/25 15:53:36",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市楠梓區啟昌街",
+    "units": "右昌分隊",
+    "current_units": "右昌分隊",
+    "units_history": [
+      {
+        "units": "右昌分隊",
+        "timestamp": "2026-12-25T15:54:31.545743"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T15:54:31.545743"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:55:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T15:58:00"
+      }
+    ]
+  },
+  "480e16d108340d1d70c461063714de13": {
+    "time": "2026/12/25 15:57:06",
+    "category": "緊急救護",
+    "sub_category": "路倒",
+    "location": "高雄市旗津區",
+    "units": "旗津分隊",
+    "current_units": "旗津分隊",
+    "units_history": [
+      {
+        "units": "旗津分隊",
+        "timestamp": "2026-12-25T15:58:31.623069"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T15:58:31.623069"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T15:59:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:02:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:08:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:11:00"
+      }
+    ]
+  },
+  "1dfc13ee340a189668d7b3256c1f8977": {
+    "time": "2026/12/25 16:07:07",
+    "category": "火災",
+    "sub_category": "其他",
+    "location": "高雄市林園區林內路",
+    "units": "和發分隊,林園分隊,高桂分隊",
+    "current_units": "和發分隊,林園分隊,高桂分隊",
+    "units_history": [
+      {
+        "units": "林園分隊",
+        "timestamp": "2026-12-25T16:08:31.684208"
+      },
+      {
+        "units": "林園分隊,高桂分隊",
+        "timestamp": "2026-12-25T16:10:00"
+      },
+      {
+        "units": "和發分隊,林園分隊,高桂分隊",
+        "timestamp": "2026-12-25T16:11:00"
+      }
+    ],
+    "current_status": "火已滅",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:08:31.684208"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:09:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:18:00"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:20:00"
+      },
+      {
+        "status": "火已控",
+        "timestamp": "2026-12-25T16:22:00"
+      },
+      {
+        "status": "火已滅",
+        "timestamp": "2026-12-25T16:25:00"
+      }
+    ]
+  },
+  "73eaa04b77313fe5dcef1a0fa89bd18a": {
+    "time": "2026/12/25 16:09:34",
+    "category": "緊急救護",
+    "sub_category": "其他",
+    "location": "高雄市鳳山區",
+    "units": "鳳山分隊",
+    "current_units": "鳳山分隊",
+    "units_history": [
+      {
+        "units": "鳳山分隊",
+        "timestamp": "2026-12-25T16:10:31.563529"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:10:31.563529"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:11:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:18:00"
+      }
+    ]
+  },
+  "0c88ef6ff3e39c9ca09a8f07dc5c36ef": {
+    "time": "2026/12/25 16:19:40",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市三民區建國二路",
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-25T16:20:31.769454"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:20:31.769454"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:21:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:24:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:43:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:48:00"
+      }
+    ]
+  },
+  "42bf4b5ae3718873e27e21cd1d443d44": {
+    "time": "2026/12/25 16:20:50",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市楠梓區",
+    "units": "楠梓分隊",
+    "current_units": "楠梓分隊",
+    "units_history": [
+      {
+        "units": "楠梓分隊",
+        "timestamp": "2026-12-25T16:21:31.671314"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:21:31.671314"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:22:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:29:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:35:00"
+      }
+    ]
+  },
+  "fe849a754fe2eae05b7c08c3a3b13f5d": {
+    "time": "2026/12/25 16:22:35",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鼓山區",
+    "units": "十全分隊",
+    "current_units": "十全分隊",
+    "units_history": [
+      {
+        "units": "十全分隊",
+        "timestamp": "2026-12-25T16:23:31.855005"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:23:31.855005"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:24:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:28:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:39:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:47:00"
+      }
+    ]
+  },
+  "68174859e08b07615721b53c7f204109": {
+    "time": "2026/12/25 16:22:06",
+    "category": "緊急救護",
+    "sub_category": "路倒",
+    "location": "高雄市林園區",
+    "units": "大林分隊",
+    "current_units": "大林分隊",
+    "units_history": [
+      {
+        "units": "大林分隊",
+        "timestamp": "2026-12-25T16:23:31.855005"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:23:31.855005"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:30:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:35:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:38:00"
+      }
+    ]
+  },
+  "5632d2229c357c78dfa1a01e463a8dc8": {
+    "time": "2026/12/25 16:24:54",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市苓雅區光華一路",
+    "units": "新興分隊,苓雅分隊",
+    "current_units": "新興分隊,苓雅分隊",
+    "units_history": [
+      {
+        "units": "新興分隊,苓雅分隊",
+        "timestamp": "2026-12-25T16:25:31.760268"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:25:31.760268"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:26:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:31:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:41:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:48:00"
+      }
+    ]
+  },
+  "9b9cb13634f8abc6a469724e166e4c0c": {
+    "time": "2026/12/25 16:25:41",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳳山區市立中崙國小[高雄市鳳山區中崙四路",
+    "units": "鳳祥分隊",
+    "current_units": "鳳祥分隊",
+    "units_history": [
+      {
+        "units": "鳳祥分隊",
+        "timestamp": "2026-12-25T16:26:32.060303"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:26:32.060303"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:30:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:31:00"
+      }
+    ]
+  },
+  "a4e8273e0242282737b2c6d16e968690": {
+    "time": "2026/12/25 16:29:05",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市楠梓區德民路",
+    "units": "右昌分隊",
+    "current_units": "右昌分隊",
+    "units_history": [
+      {
+        "units": "右昌分隊",
+        "timestamp": "2026-12-25T16:29:31.806009"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:29:31.806009"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:33:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:46:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:53:00"
+      }
+    ]
+  },
+  "a99f803f329fe1a26880f9c36f255c43": {
+    "time": "2026/12/25 16:28:41",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市小港區",
+    "units": "大林分隊",
+    "current_units": "大林分隊",
+    "units_history": [
+      {
+        "units": "大林分隊",
+        "timestamp": "2026-12-25T16:29:31.806009"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:29:31.806009"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:32:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:39:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:51:00"
+      }
+    ]
+  },
+  "872a6bfcb26dc829b4f505f7e770539c": {
+    "time": "2026/12/25 16:28:00",
+    "category": "緊急救護",
+    "sub_category": "路倒",
+    "location": "高雄市鳥松區中山路",
+    "units": "鳥松分隊",
+    "current_units": "鳥松分隊",
+    "units_history": [
+      {
+        "units": "鳥松分隊",
+        "timestamp": "2026-12-25T16:29:31.806009"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:29:31.806009"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:38:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:47:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:58:00"
+      }
+    ]
+  },
+  "5712a964ab97dbca8cb08e5c02a00e1e": {
+    "time": "2026/12/25 16:34:58",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市三民區鼎山街",
+    "units": "鼎金分隊",
+    "current_units": "鼎金分隊",
+    "units_history": [
+      {
+        "units": "鼎金分隊",
+        "timestamp": "2026-12-25T16:35:31.884096"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:35:31.884096"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:36:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:39:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:46:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:47:00"
+      }
+    ]
+  },
+  "e7c6809d89fe4b87643468ec9fb24153": {
+    "time": "2026/12/25 16:35:05",
+    "category": "火災",
+    "sub_category": "雜草(含廢棄物、墓地)",
+    "location": "高雄市六龜區中正路",
+    "units": "寶來分隊",
+    "current_units": "寶來分隊",
+    "units_history": [
+      {
+        "units": "寶來分隊",
+        "timestamp": "2026-12-25T16:36:31.792040"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:36:31.792040"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:37:00"
+      }
+    ]
+  },
+  "018ea139639a252e68b8d58257c18bc8": {
+    "time": "2026/12/25 16:38:59",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市大寮區",
+    "units": "大寮分隊",
+    "current_units": "大寮分隊",
+    "units_history": [
+      {
+        "units": "大寮分隊",
+        "timestamp": "2026-12-25T16:39:31.843703"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:39:31.843703"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:41:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:48:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:58:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:12:00"
+      }
+    ]
+  },
+  "c814c6c1c0d2585ef9bae7ef485e2058": {
+    "time": "2026/12/25 16:35:05",
+    "category": "火災",
+    "sub_category": "雜草(含廢棄物、墓地)",
+    "location": "高雄市六龜區",
+    "units": "寶來分隊",
+    "current_units": "寶來分隊",
+    "units_history": [
+      {
+        "units": "寶來分隊",
+        "timestamp": "2026-12-25T16:39:31.843703"
+      }
+    ],
+    "current_status": "火已滅",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:39:31.843703"
+      },
+      {
+        "status": "火已滅",
+        "timestamp": "2026-12-25T16:51:00"
+      }
+    ]
+  },
+  "e050e97944b6d503118827b24359af66": {
+    "time": "2026/12/25 16:43:07",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市苓雅區",
+    "units": "苓雅分隊",
+    "current_units": "苓雅分隊",
+    "units_history": [
+      {
+        "units": "苓雅分隊",
+        "timestamp": "2026-12-25T16:43:31.740607"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:43:31.740607"
+      }
+    ]
+  },
+  "136790c09db69d5a448a08ca3ab10fad": {
+    "time": "2026/12/25 16:43:13",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市前鎮區光華二路",
+    "units": "瑞隆分隊",
+    "current_units": "瑞隆分隊",
+    "units_history": [
+      {
+        "units": "瑞隆分隊",
+        "timestamp": "2026-12-25T16:44:31.840965"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:44:31.840965"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:50:00"
+      }
+    ]
+  },
+  "5c1422b62523f3a86c5c7a7b037c7e91": {
+    "time": "2026/12/25 16:43:07",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市苓雅區正義路",
+    "units": "苓雅分隊",
+    "current_units": "苓雅分隊",
+    "units_history": [
+      {
+        "units": "苓雅分隊",
+        "timestamp": "2026-12-25T16:44:31.840965"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:44:31.840965"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:51:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:58:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:07:00"
+      }
+    ]
+  },
+  "3dbc8ce72af6c200a2823d00a518b791": {
+    "time": "2026/12/25 16:25:41",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳳山區中崙四路",
+    "units": "鳳祥分隊",
+    "current_units": "鳳祥分隊",
+    "units_history": [
+      {
+        "units": "鳳祥分隊",
+        "timestamp": "2026-12-25T16:44:31.840965"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:44:31.840965"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:45:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T16:54:00"
+      }
+    ]
+  },
+  "579c71de068524b67ceafdb5aadc50a7": {
+    "time": "2026/12/25 16:46:03",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T16:46:31.930262"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:46:31.930262"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:47:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:52:00"
+      }
+    ]
+  },
+  "081e352fa0b107773f290817baec9044": {
+    "time": "2026/12/25 16:46:53",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市燕巢區安西路",
+    "units": "燕巢分隊",
+    "current_units": "燕巢分隊",
+    "units_history": [
+      {
+        "units": "燕巢分隊",
+        "timestamp": "2026-12-25T16:47:31.980403"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:47:31.980403"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:49:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:53:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T16:59:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:08:00"
+      }
+    ]
+  },
+  "6ea21cacc4774d35b2b547177eaffe9f": {
+    "time": "2026/12/25 16:46:27",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市六龜區",
+    "units": "六龜分隊",
+    "current_units": "六龜分隊",
+    "units_history": [
+      {
+        "units": "六龜分隊",
+        "timestamp": "2026-12-25T16:47:31.980403"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:47:31.980403"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:48:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:02:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:20:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:53:00"
+      }
+    ]
+  },
+  "ed8c117d0d42459df1e3cacda0cbe652": {
+    "time": "2026/12/25 16:47:50",
+    "category": "緊急救護",
+    "sub_category": "其他",
+    "location": "高雄市鹽埕區",
+    "units": "鼓山分隊",
+    "current_units": "鼓山分隊",
+    "units_history": [
+      {
+        "units": "鼓山分隊",
+        "timestamp": "2026-12-25T16:48:31.971403"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:48:31.971403"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:51:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T16:54:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:00:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:13:00"
+      }
+    ]
+  },
+  "9bfde79a749561d196a8568e76e7c3db": {
+    "time": "2026/12/25 16:59:10",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳳山區中山路",
+    "units": "鳳山分隊",
+    "current_units": "鳳山分隊",
+    "units_history": [
+      {
+        "units": "鳳山分隊",
+        "timestamp": "2026-12-25T16:59:45.843896"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:59:45.843896"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:01:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:05:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:11:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:17:00"
+      }
+    ]
+  },
+  "2b7842a65c145b2526c087e7f059c791": {
+    "time": "2026/12/25 16:58:39",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前鎮區",
+    "units": "成功分隊",
+    "current_units": "成功分隊",
+    "units_history": [
+      {
+        "units": "成功分隊",
+        "timestamp": "2026-12-25T16:59:45.843896"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T16:59:45.843896"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:01:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:03:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:08:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:17:00"
+      }
+    ]
+  },
+  "586f333df2558ea187af11aa19072d4f": {
+    "time": "2026/12/25 16:58:33",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市楠梓區後昌新路",
+    "units": "右昌分隊",
+    "current_units": "右昌分隊",
+    "units_history": [
+      {
+        "units": "右昌分隊",
+        "timestamp": "2026-12-25T16:59:45.843896"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T16:59:45.843896"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:02:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:07:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:21:00"
+      }
+    ]
+  },
+  "666d691f3a14117ef99b5baab1a2bcf9": {
+    "time": "2026/12/25 16:59:09",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鳥松區",
+    "units": "鳥松分隊",
+    "current_units": "鳥松分隊",
+    "units_history": [
+      {
+        "units": "鳥松分隊",
+        "timestamp": "2026-12-25T17:00:32.477305"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:00:32.477305"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:01:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:06:00"
+      }
+    ]
+  },
+  "d0c7ae141a6e0e2321e696e4d75a3dd9": {
+    "time": "2026/12/25 17:01:02",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市楠梓區",
+    "units": "後勁分隊",
+    "current_units": "後勁分隊",
+    "units_history": [
+      {
+        "units": "後勁分隊",
+        "timestamp": "2026-12-25T17:01:39.358366"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:01:39.358366"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:02:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:06:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:17:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:22:00"
+      }
+    ]
+  },
+  "6ae5f5d60dafc544b48e3f55b7519615": {
+    "time": "2026/12/25 17:01:33",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市左營區曾子路",
+    "units": "新莊分隊",
+    "current_units": "新莊分隊",
+    "units_history": [
+      {
+        "units": "新莊分隊",
+        "timestamp": "2026-12-25T17:02:32.780806"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:02:32.780806"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:03:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:06:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:08:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:14:00"
+      }
+    ]
+  },
+  "12100827f182aebb7a99d4a22f125181": {
+    "time": "2026/12/25 17:04:31",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市彌陀區",
+    "units": "梓官分隊",
+    "current_units": "梓官分隊",
+    "units_history": [
+      {
+        "units": "梓官分隊",
+        "timestamp": "2026-12-25T17:05:32.248016"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:05:32.248016"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:06:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:14:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:23:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:37:00"
+      }
+    ]
+  },
+  "0bed65037bb53fab1cf9f858522d5760": {
+    "time": "2026/12/25 17:10:25",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T17:11:32.365118"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:11:32.365118"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:12:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:16:00"
+      }
+    ]
+  },
+  "ef97f8d1c733cb1e75fdf7ffd727da8d": {
+    "time": "2026/12/25 17:11:01",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市小港區松泰街",
+    "units": "高桂分隊",
+    "current_units": "高桂分隊",
+    "units_history": [
+      {
+        "units": "高桂分隊",
+        "timestamp": "2026-12-25T17:12:32.162341"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:12:32.162341"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:14:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:17:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:28:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:29:00"
+      }
+    ]
+  },
+  "97c668e3882faa02c84522e07df69732": {
+    "time": "2026/12/25 17:22:40",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市路竹區金平路",
+    "units": "路竹分隊",
+    "current_units": "路竹分隊",
+    "units_history": [
+      {
+        "units": "路竹分隊",
+        "timestamp": "2026-12-25T17:23:32.216858"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:23:32.216858"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:25:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:30:00"
+      }
+    ]
+  },
+  "922e2680a5992551d117a85873c1cd82": {
+    "time": "2026/12/25 17:31:54",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市杉林區",
+    "units": "杉林分隊",
+    "current_units": "杉林分隊",
+    "units_history": [
+      {
+        "units": "杉林分隊",
+        "timestamp": "2026-12-25T17:33:31.470867"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:33:31.470867"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:43:00"
+      }
+    ]
+  },
+  "771003c687f89aa403e1da97e6fe021e": {
+    "time": "2026/12/25 17:34:12",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前鎮區",
+    "units": "瑞隆分隊",
+    "current_units": "瑞隆分隊",
+    "units_history": [
+      {
+        "units": "瑞隆分隊",
+        "timestamp": "2026-12-25T17:35:31.415222"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:35:31.415222"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:40:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:51:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:58:00"
+      }
+    ]
+  },
+  "bada5440897e161fb5e37b7bda41d117": {
+    "time": "2026/12/25 17:39:37",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前鎮區",
+    "units": "前鎮分隊",
+    "current_units": "前鎮分隊",
+    "units_history": [
+      {
+        "units": "前鎮分隊",
+        "timestamp": "2026-12-25T17:40:31.343260"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:40:31.343260"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:43:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:48:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:55:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:03:00"
+      }
+    ]
+  },
+  "b56efd47d19ee500bd824d47c1865022": {
+    "time": "2026/12/25 17:40:46",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "鼎金分隊",
+    "current_units": "鼎金分隊",
+    "units_history": [
+      {
+        "units": "鼎金分隊",
+        "timestamp": "2026-12-25T17:41:31.250797"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:41:31.250797"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:43:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:45:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:53:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T17:54:00"
+      }
+    ]
+  },
+  "ecabcf03f4172de4ee27227c5aebdacd": {
+    "time": "2026/12/25 17:43:15",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前鎮區公正路",
+    "units": "五甲分隊,瑞隆分隊",
+    "current_units": "五甲分隊,瑞隆分隊",
+    "units_history": [
+      {
+        "units": "五甲分隊,瑞隆分隊",
+        "timestamp": "2026-12-25T17:44:31.329927"
+      }
+    ],
+    "current_status": "送醫中",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:44:31.329927"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:48:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:54:00"
+      }
+    ]
+  },
+  "c43e9c2f04dce6404ca33dabba59a131": {
+    "time": "2026/12/25 17:43:13",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前鎮區公正路",
+    "units": "五甲分隊",
+    "current_units": "五甲分隊",
+    "units_history": [
+      {
+        "units": "五甲分隊",
+        "timestamp": "2026-12-25T17:44:31.329927"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:44:31.329927"
+      }
+    ]
+  },
+  "d92560749d42511570f88471ed398de8": {
+    "time": "2026/12/25 17:45:04",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鳳山區",
+    "units": "五甲分隊",
+    "current_units": "五甲分隊",
+    "units_history": [
+      {
+        "units": "五甲分隊",
+        "timestamp": "2026-12-25T17:46:31.428331"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:46:31.428331"
+      }
+    ]
+  },
+  "edaae0c218aa6eafd5da32189f5109c8": {
+    "time": "2026/12/25 17:45:04",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市鳳山區林森路",
+    "units": "五甲分隊",
+    "current_units": "五甲分隊",
+    "units_history": [
+      {
+        "units": "五甲分隊",
+        "timestamp": "2026-12-25T17:47:31.289130"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:47:31.289130"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:50:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:01:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:08:00"
+      }
+    ]
+  },
+  "8bb6b41553d7ac6d5c0aedd3687e0d68": {
+    "time": "2026/12/25 17:47:18",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前鎮區",
+    "units": "成功分隊",
+    "current_units": "成功分隊",
+    "units_history": [
+      {
+        "units": "成功分隊",
+        "timestamp": "2026-12-25T17:48:31.444584"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:48:31.444584"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:50:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:55:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T17:57:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:02:00"
+      }
+    ]
+  },
+  "632c2a5fe4481a515c5d6fab6aa24797": {
+    "time": "2026/12/25 17:49:18",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市岡山區",
+    "units": "岡山分隊",
+    "current_units": "岡山分隊",
+    "units_history": [
+      {
+        "units": "岡山分隊",
+        "timestamp": "2026-12-25T17:50:31.426881"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:50:31.426881"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:51:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:59:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:06:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:18:00"
+      }
+    ]
+  },
+  "60bb47bb5a970806507ade8120e9cf00": {
+    "time": "2026/12/25 17:53:43",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T17:54:31.615139"
+      }
+    ],
+    "current_status": "送醫中",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:54:31.615139"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:55:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:02:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:10:00"
+      }
+    ]
+  },
+  "7bef3e04f7e6987fc805d64564ee69c4": {
+    "time": "2026/12/25 17:53:19",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳥松區文海街",
+    "units": "鳥松分隊",
+    "current_units": "鳥松分隊",
+    "units_history": [
+      {
+        "units": "鳥松分隊",
+        "timestamp": "2026-12-25T17:54:31.615139"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:54:31.615139"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:55:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:57:00"
+      }
+    ]
+  },
+  "2a9cbfc5c7f51a5680f8404d8c49f6fb": {
+    "time": "2026/12/25 17:54:11",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市三民區九如二路",
+    "units": "十全分隊",
+    "current_units": "十全分隊",
+    "units_history": [
+      {
+        "units": "十全分隊",
+        "timestamp": "2026-12-25T17:55:31.394839"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T17:55:31.394839"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T17:58:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:20:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:21:00"
+      }
+    ]
+  },
+  "750d4f1ecd07847f9269ed017998d55e": {
+    "time": "2026/12/25 17:57:59",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳳山區南華一路",
+    "units": "鳳祥分隊",
+    "current_units": "鳳祥分隊",
+    "units_history": [
+      {
+        "units": "鳳祥分隊",
+        "timestamp": "2026-12-25T17:59:31.557390"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T17:59:31.557390"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:02:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:04:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:14:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:42:00"
+      }
+    ]
+  },
+  "d425e02810a6a533866167681052700b": {
+    "time": "2026/12/25 18:01:06",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳳山區自由路",
+    "units": "苓雅分隊",
+    "current_units": "苓雅分隊",
+    "units_history": [
+      {
+        "units": "苓雅分隊",
+        "timestamp": "2026-12-25T18:01:31.477915"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:01:31.477915"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:02:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:08:00"
+      }
+    ]
+  },
+  "48d5fe7797e5665780254b26b4ed0895": {
+    "time": "2026/12/25 18:00:05",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鳳山區",
+    "units": "",
+    "current_units": "",
+    "units_history": [
+      {
+        "units": "",
+        "timestamp": "2026-12-25T18:01:31.477915"
+      }
+    ],
+    "current_status": "已受理",
+    "status_history": [
+      {
+        "status": "已受理",
+        "timestamp": "2026-12-25T18:01:31.477915"
+      }
+    ]
+  },
+  "46fff72482397c66346e4d1b5bcf4ce1": {
+    "time": "2026/12/25 18:13:11",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市三民區北平二街",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T18:14:31.710044"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:14:31.710044"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:15:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:19:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:28:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:32:00"
+      }
+    ]
+  },
+  "767172894b32878908f4e427619efaea": {
+    "time": "2026/12/25 18:15:44",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市左營區",
+    "units": "新莊分隊",
+    "current_units": "新莊分隊",
+    "units_history": [
+      {
+        "units": "新莊分隊",
+        "timestamp": "2026-12-25T18:16:31.644177"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:16:31.644177"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:18:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:24:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:46:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:50:00"
+      }
+    ]
+  },
+  "61a5afb4615c98fd550240589cbbd82a": {
+    "time": "2026/12/25 18:16:14",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市大寮區",
+    "units": "大寮分隊",
+    "current_units": "大寮分隊",
+    "units_history": [
+      {
+        "units": "大寮分隊",
+        "timestamp": "2026-12-25T18:17:31.697422"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:17:31.697422"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:18:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:20:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:26:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:31:00"
+      }
+    ]
+  },
+  "e86fa77cd91638245d394fba6a9979d8": {
+    "time": "2026/12/25 18:19:06",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市旗津區",
+    "units": "旗津分隊",
+    "current_units": "旗津分隊",
+    "units_history": [
+      {
+        "units": "旗津分隊",
+        "timestamp": "2026-12-25T18:20:31.563025"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:20:31.563025"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:25:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:34:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:51:00"
+      }
+    ]
+  },
+  "9bda60be2801d4f2b7df323c56e4c140": {
+    "time": "2026/12/25 18:21:39",
+    "category": "火災",
+    "sub_category": "其他",
+    "location": "高雄市旗津區",
+    "units": "旗津分隊",
+    "current_units": "旗津分隊",
+    "units_history": [
+      {
+        "units": "旗津分隊",
+        "timestamp": "2026-12-25T18:23:31.703524"
+      },
+      {
+        "units": "前鎮分隊,小港分隊,旗津分隊",
+        "timestamp": "2026-12-25T18:24:00"
+      },
+      {
+        "units": "前鎮分隊,小港分隊,新興分隊,旗津分隊",
+        "timestamp": "2026-12-25T18:26:00"
+      },
+      {
+        "units": "旗津分隊",
+        "timestamp": "2026-12-25T18:28:00"
+      }
+    ],
+    "current_status": "火已滅",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:23:31.703524"
+      },
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:24:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:25:00"
+      },
+      {
+        "status": "火已滅",
+        "timestamp": "2026-12-25T18:31:00"
+      }
+    ]
+  },
+  "eba4ceabd4bad89e4dea6fd77c3baa7e": {
+    "time": "2026/12/25 18:25:51",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市梓官區",
+    "units": "梓官分隊",
+    "current_units": "梓官分隊",
+    "units_history": [
+      {
+        "units": "梓官分隊",
+        "timestamp": "2026-12-25T18:26:31.699246"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:26:31.699246"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:28:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:35:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:42:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:50:00"
+      }
+    ]
+  },
+  "7bad34365d793a690aca634524f9d2a1": {
+    "time": "2026/12/25 18:27:16",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市楠梓區旗楠路",
+    "units": "楠梓分隊",
+    "current_units": "楠梓分隊",
+    "units_history": [
+      {
+        "units": "楠梓分隊",
+        "timestamp": "2026-12-25T18:28:31.816125"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:28:31.816125"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:32:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:43:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:52:00"
+      }
+    ]
+  },
+  "9233a8a0bf67bb30dda09f87e8e2ae9b": {
+    "time": "2026/12/25 18:28:10",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市前鎮區鎮東二街",
+    "units": "成功分隊",
+    "current_units": "成功分隊",
+    "units_history": [
+      {
+        "units": "成功分隊",
+        "timestamp": "2026-12-25T18:29:32.059374"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:29:32.059374"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:31:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:33:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:35:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:42:00"
+      }
+    ]
+  },
+  "4370008a643292d38cefda35c8ae27c3": {
+    "time": "2026/12/25 18:32:01",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市大寮區",
+    "units": "中庄分隊",
+    "current_units": "中庄分隊",
+    "units_history": [
+      {
+        "units": "中庄分隊",
+        "timestamp": "2026-12-25T18:32:31.944671"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:32:31.944671"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:35:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:41:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:55:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:12:00"
+      }
+    ]
+  },
+  "2dfb91a83115b1c88324f809a8cfff5f": {
+    "time": "2026/12/25 18:31:29",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市楠梓區",
+    "units": "右昌分隊",
+    "current_units": "右昌分隊",
+    "units_history": [
+      {
+        "units": "右昌分隊",
+        "timestamp": "2026-12-25T18:32:31.944671"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:32:31.944671"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:36:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:47:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:50:00"
+      }
+    ]
+  },
+  "005f2abfd00ced63bbac059399035ed7": {
+    "time": "2026/12/25 18:38:51",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鳥松區",
+    "units": "鳳山分隊",
+    "current_units": "鳳山分隊",
+    "units_history": [
+      {
+        "units": "中庄分隊",
+        "timestamp": "2026-12-25T18:39:32.145522"
+      },
+      {
+        "units": "鳳山分隊",
+        "timestamp": "2026-12-25T18:40:00"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:39:32.145522"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:42:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:49:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:57:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:07:00"
+      }
+    ]
+  },
+  "8851db23c0fd7b1edbba904503da9eea": {
+    "time": "2026/12/25 18:39:34",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鼓山區",
+    "units": "鼓山分隊",
+    "current_units": "鼓山分隊",
+    "units_history": [
+      {
+        "units": "鼓山分隊",
+        "timestamp": "2026-12-25T18:40:32.065790"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:40:32.065790"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:42:00"
+      }
+    ]
+  },
+  "afdcb649afbb4122fe032de1c691473e": {
+    "time": "2026/12/25 18:40:11",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前金區",
+    "units": "前金分隊",
+    "current_units": "前金分隊",
+    "units_history": [
+      {
+        "units": "前金分隊",
+        "timestamp": "2026-12-25T18:41:31.814364"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:41:31.814364"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:42:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:46:00"
+      }
+    ]
+  },
+  "293b409267af75e2b0c6067b46011897": {
+    "time": "2026/12/25 18:39:34",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市鼓山區鼓山一路",
+    "units": "鼓山分隊",
+    "current_units": "鼓山分隊",
+    "units_history": [
+      {
+        "units": "鼓山分隊",
+        "timestamp": "2026-12-25T18:43:31.907692"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:43:31.907692"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:44:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:48:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T18:53:00"
+      }
+    ]
+  },
+  "a247ee1837eb38bc299b0d298a52834c": {
+    "time": "2026/12/25 18:44:06",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前金區",
+    "units": "前金分隊",
+    "current_units": "前金分隊",
+    "units_history": [
+      {
+        "units": "前金分隊",
+        "timestamp": "2026-12-25T18:45:32.005105"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:45:32.005105"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:46:00"
+      }
+    ]
+  },
+  "1e2dd77bb65bbc38ff69a3ffaa900127": {
+    "time": "2026/12/25 18:45:31",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市左營區大中二路",
+    "units": "新莊分隊",
+    "current_units": "新莊分隊",
+    "units_history": [
+      {
+        "units": "新莊分隊",
+        "timestamp": "2026-12-25T18:46:32.411751"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:46:32.411751"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:48:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T18:50:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T18:56:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:05:00"
+      }
+    ]
+  },
+  "e4a9cdc034bf80d71484474ddee79351": {
+    "time": "2026/12/25 18:46:04",
+    "category": "其他",
+    "sub_category": "其他",
+    "location": "高雄市前鎮區",
+    "units": "成功分隊,瑞隆分隊",
+    "current_units": "成功分隊,瑞隆分隊",
+    "units_history": [
+      {
+        "units": "成功分隊",
+        "timestamp": "2026-12-25T18:47:32.197903"
+      },
+      {
+        "units": "成功分隊,瑞隆分隊",
+        "timestamp": "2026-12-25T18:48:00"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:47:32.197903"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:48:00"
+      }
+    ]
+  },
+  "80f38b07c3d519b433b720083a81a169": {
+    "time": "2026/12/25 18:52:15",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市岡山區岡山北路",
+    "units": "岡山分隊",
+    "current_units": "岡山分隊",
+    "units_history": [
+      {
+        "units": "岡山分隊",
+        "timestamp": "2026-12-25T18:53:31.976859"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:53:31.976859"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:55:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:00:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:07:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:10:00"
+      }
+    ]
+  },
+  "07aca7c5096213a8b3f403baccce7e9d": {
+    "time": "2026/12/25 18:53:58",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市左營區富民路和德威街",
+    "units": "鼎金分隊",
+    "current_units": "鼎金分隊",
+    "units_history": [
+      {
+        "units": "鼎金分隊",
+        "timestamp": "2026-12-25T18:54:32.162386"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:54:32.162386"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:56:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:01:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:08:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:18:00"
+      }
+    ]
+  },
+  "afb54c91730e6a293c49a61dfb061dae": {
+    "time": "2026/12/25 18:57:39",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市新興區",
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-25T18:58:31.908948"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:58:31.908948"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T18:59:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:06:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:23:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:26:00"
+      }
+    ]
+  },
+  "0bcbe4a451a7c318728a45f5de472bab": {
+    "time": "2026/12/25 18:57:58",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前鎮區正勤路",
+    "units": "成功分隊",
+    "current_units": "成功分隊",
+    "units_history": [
+      {
+        "units": "成功分隊",
+        "timestamp": "2026-12-25T18:59:31.777982"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T18:59:31.777982"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:01:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:03:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:06:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:15:00"
+      }
+    ]
+  },
+  "e88c44c71c7d90ab252066ac8955d742": {
+    "time": "2026/12/25 19:08:37",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前金區瑞源路",
+    "units": "前金分隊",
+    "current_units": "前金分隊",
+    "units_history": [
+      {
+        "units": "前金分隊",
+        "timestamp": "2026-12-25T19:09:32.106845"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:09:32.106845"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:12:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:19:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:21:00"
+      }
+    ]
+  },
+  "09c8ef77f6520d93186deb98737edd2f": {
+    "time": "2026/12/25 19:10:26",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市左營區",
+    "units": "鼎金分隊",
+    "current_units": "鼎金分隊",
+    "units_history": [
+      {
+        "units": "鼎金分隊",
+        "timestamp": "2026-12-25T19:11:32.014124"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:11:32.014124"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:17:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:30:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:33:00"
+      }
+    ]
+  },
+  "4d880fcc7afe6e5fcb998192735fd077": {
+    "time": "2026/12/25 19:12:45",
+    "category": "火災",
+    "sub_category": "汽機車",
+    "location": "高雄市三民區",
+    "units": "大昌分隊,楠梓分隊,鼎金分隊",
+    "current_units": "大昌分隊,楠梓分隊,鼎金分隊",
+    "units_history": [
+      {
+        "units": "楠梓分隊",
+        "timestamp": "2026-12-25T19:14:32.045129"
+      },
+      {
+        "units": "大昌分隊,楠梓分隊,鼎金分隊",
+        "timestamp": "2026-12-25T19:17:00"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:14:32.045129"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:15:00"
+      }
+    ]
+  },
+  "8c69076de975ce56fd893a6885127761": {
+    "time": "2026/12/25 19:14:39",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市小港區",
+    "units": "高桂分隊",
+    "current_units": "高桂分隊",
+    "units_history": [
+      {
+        "units": "高桂分隊",
+        "timestamp": "2026-12-25T19:15:32.115503"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:15:32.115503"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:18:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:22:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:26:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:33:00"
+      }
+    ]
+  },
+  "d1030644537de1df470bc6bf53d209d4": {
+    "time": "2026/12/25 19:14:34",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T19:15:32.115503"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:15:32.115503"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:16:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:19:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:39:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:48:00"
+      }
+    ]
+  },
+  "1e3ac7f0b418b327a6fd357ebc85a58e": {
+    "time": "2026/12/25 19:14:32",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鳳山區",
+    "units": "鳳祥分隊",
+    "current_units": "鳳祥分隊",
+    "units_history": [
+      {
+        "units": "鳳祥分隊",
+        "timestamp": "2026-12-25T19:15:32.115503"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:15:32.115503"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:17:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:21:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:22:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:39:00"
+      }
+    ]
+  },
+  "0cde74bb5cc39cd5a57799b9645debf3": {
+    "time": "2026/12/25 19:12:45",
+    "category": "火災",
+    "sub_category": "汽機車",
+    "location": "高雄市三民區鼎力路",
+    "units": "大昌分隊,鼎金分隊",
+    "current_units": "大昌分隊,鼎金分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊,楠梓分隊,鼎金分隊",
+        "timestamp": "2026-12-25T19:19:32.181195"
+      },
+      {
+        "units": "大昌分隊,鼎金分隊",
+        "timestamp": "2026-12-25T19:20:00"
+      },
+      {
+        "units": "大昌分隊,楠梓分隊,鼎金分隊",
+        "timestamp": "2026-12-25T19:24:00"
+      },
+      {
+        "units": "大昌分隊,鼎金分隊",
+        "timestamp": "2026-12-25T19:26:00"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:19:32.181195"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:26:00"
+      }
+    ]
+  },
+  "29c9e0eadf1ad80432f45bb5121ade13": {
+    "time": "2026/12/25 19:20:01",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市岡山區",
+    "units": "岡山分隊",
+    "current_units": "岡山分隊",
+    "units_history": [
+      {
+        "units": "岡山分隊",
+        "timestamp": "2026-12-25T19:20:32.182093"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:20:32.182093"
+      }
+    ]
+  },
+  "5293535db9e096561acddff89171ba86": {
+    "time": "2026/12/25 19:24:56",
+    "category": "緊急救護",
+    "sub_category": "路倒",
+    "location": "高雄市岡山區壽天路",
+    "units": "岡山分隊",
+    "current_units": "岡山分隊",
+    "units_history": [
+      {
+        "units": "岡山分隊",
+        "timestamp": "2026-12-25T19:25:32.701221"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:25:32.701221"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:29:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:36:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:37:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:54:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:57:00"
+      }
+    ]
+  },
+  "afe6a44c0267078ea519710e3aed1def": {
+    "time": "2026/12/25 19:24:42",
+    "category": "緊急救護",
+    "sub_category": "其他",
+    "location": "高雄市三民區",
+    "units": "",
+    "current_units": "",
+    "units_history": [
+      {
+        "units": "",
+        "timestamp": "2026-12-25T19:25:32.701221"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:25:32.701221"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:32:00"
+      }
+    ]
+  },
+  "c766b94a576abe88517c8161307c7a93": {
+    "time": "2026/12/25 19:26:04",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市苓雅區",
+    "units": "苓雅分隊",
+    "current_units": "苓雅分隊",
+    "units_history": [
+      {
+        "units": "苓雅分隊",
+        "timestamp": "2026-12-25T19:26:37.078466"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:26:37.078466"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:27:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:32:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:44:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:45:00"
+      }
+    ]
+  },
+  "20c094e8ece6ec645e952d6a6eab6ad5": {
+    "time": "2026/12/25 19:28:33",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市阿蓮區民族路",
+    "units": "阿蓮分隊",
+    "current_units": "阿蓮分隊",
+    "units_history": [
+      {
+        "units": "阿蓮分隊",
+        "timestamp": "2026-12-25T19:29:32.671440"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:29:32.671440"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:33:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:41:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:57:00"
+      }
+    ]
+  },
+  "b2182363e2411933f003a6f33f3845d5": {
+    "time": "2026/12/25 19:31:12",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市楠梓區",
+    "units": "後勁分隊",
+    "current_units": "後勁分隊",
+    "units_history": [
+      {
+        "units": "後勁分隊",
+        "timestamp": "2026-12-25T19:31:32.300270"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:31:32.300270"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:32:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:36:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:38:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:45:00"
+      }
+    ]
+  },
+  "0dd26010c3f3fad1eedbf5fa0d132782": {
+    "time": "2026/12/25 19:30:14",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "十全分隊",
+    "current_units": "十全分隊",
+    "units_history": [
+      {
+        "units": "十全分隊",
+        "timestamp": "2026-12-25T19:31:32.300270"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:31:32.300270"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:32:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:38:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:54:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T20:01:00"
+      }
+    ]
+  },
+  "75fedb2ecbe18d5352c0548e4f813fd3": {
+    "time": "2026/12/25 19:32:02",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市苓雅區林森二路",
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-25T19:33:31.350219"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:33:31.350219"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:39:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:48:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:51:00"
+      }
+    ]
+  },
+  "e467001ccd12d4bb2ee728bdb2efedd6": {
+    "time": "2026/12/25 19:35:57",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市三民區立志街",
+    "units": "十全分隊",
+    "current_units": "十全分隊",
+    "units_history": [
+      {
+        "units": "十全分隊",
+        "timestamp": "2026-12-25T19:36:31.537756"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:36:31.537756"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:37:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:43:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:58:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T20:01:00"
+      }
+    ]
+  },
+  "b2f4c8d3f145cb58255344b968b8f51c": {
+    "time": "2026/12/25 19:35:47",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市新興區",
+    "units": "前金分隊",
+    "current_units": "前金分隊",
+    "units_history": [
+      {
+        "units": "前金分隊",
+        "timestamp": "2026-12-25T19:36:31.537756"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:36:31.537756"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:38:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:41:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:52:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T20:02:00"
+      }
+    ]
+  },
+  "0f9b6ae9cdbbf0b434455387338d924d": {
+    "time": "2026/12/25 19:38:44",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鹽埕區",
+    "units": "鼓山分隊",
+    "current_units": "鼓山分隊",
+    "units_history": [
+      {
+        "units": "鼓山分隊",
+        "timestamp": "2026-12-25T19:39:31.409583"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:39:31.409583"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:41:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:46:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T19:50:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T19:59:00"
+      }
+    ]
+  },
+  "e9c564e00ea7faa7b12dce37a410c3d0": {
+    "time": "2026/12/25 19:38:26",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市左營區",
+    "units": "左營小隊",
+    "current_units": "左營小隊",
+    "units_history": [
+      {
+        "units": "左營小隊",
+        "timestamp": "2026-12-25T19:39:31.409583"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:39:31.409583"
+      }
+    ]
+  },
+  "bce8ced14c19f1d49b8f772048b5a42b": {
+    "time": "2026/12/25 19:39:43",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳳山區勝利路",
+    "units": "鳳山分隊",
+    "current_units": "鳳山分隊",
+    "units_history": [
+      {
+        "units": "鳳山分隊",
+        "timestamp": "2026-12-25T19:40:32.144996"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:40:32.144996"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:41:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:44:00"
+      }
+    ]
+  },
+  "aa302b1f228d8df37d0da285d246cb90": {
+    "time": "2026/12/25 19:44:28",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市三民區",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T19:45:31.644955"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:45:31.644955"
+      }
+    ]
+  },
+  "ea3a8b4ba8de9f48a974af3640bc5bba": {
+    "time": "2026/12/25 19:44:28",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市三民區察哈爾二街",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T19:47:31.532592"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:47:31.532592"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:49:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:51:00"
+      }
+    ]
+  },
+  "6e48f8008ff7a62628055d7a24d862c2": {
+    "time": "2026/12/25 19:50:55",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前金區中華三路",
+    "units": "前金分隊",
+    "current_units": "前金分隊",
+    "units_history": [
+      {
+        "units": "前金分隊",
+        "timestamp": "2026-12-25T19:51:31.482600"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:51:31.482600"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:52:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:55:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T20:08:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T20:10:00"
+      }
+    ]
+  },
+  "6e749baeafb4ff573ee53adc37fd77cc": {
+    "time": "2026/12/25 19:53:27",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市旗山區中洲路",
+    "units": "旗山分隊",
+    "current_units": "旗山分隊",
+    "units_history": [
+      {
+        "units": "旗山分隊",
+        "timestamp": "2026-12-25T19:54:31.483477"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:54:31.483477"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:55:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:05:00"
+      }
+    ]
+  },
+  "cc36fb997b48a42e2011257ce6a2e741": {
+    "time": "2026/12/25 19:52:44",
+    "category": "火災",
+    "sub_category": "工廠及倉庫(含石化工業設備設施)",
+    "location": "高雄市路竹區大德路",
+    "units": "仁武分隊,右昌分隊,岡山分隊,彌陀分隊,楠梓分隊,永安分隊,湖內分隊,燕巢分隊,路竹分隊,阿蓮分隊",
+    "current_units": "仁武分隊,右昌分隊,岡山分隊,彌陀分隊,楠梓分隊,永安分隊,湖內分隊,燕巢分隊,路竹分隊,阿蓮分隊",
+    "units_history": [
+      {
+        "units": "路竹分隊",
+        "timestamp": "2026-12-25T19:54:31.483477"
+      },
+      {
+        "units": "岡山分隊,路竹分隊,阿蓮分隊",
+        "timestamp": "2026-12-25T19:55:00"
+      },
+      {
+        "units": "岡山分隊,永安分隊,湖內分隊,路竹分隊,阿蓮分隊",
+        "timestamp": "2026-12-25T19:56:00"
+      },
+      {
+        "units": "仁武分隊,岡山分隊,彌陀分隊,永安分隊,湖內分隊,路竹分隊,阿蓮分隊",
+        "timestamp": "2026-12-25T19:58:00"
+      },
+      {
+        "units": "仁武分隊,右昌分隊,岡山分隊,彌陀分隊,楠梓分隊,永安分隊,湖內分隊,燕巢分隊,路竹分隊,阿蓮分隊",
+        "timestamp": "2026-12-25T20:00:00"
+      }
+    ],
+    "current_status": "火已滅",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:54:31.483477"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:56:00"
+      },
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:58:00"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:00:00"
+      },
+      {
+        "status": "火已滅",
+        "timestamp": "2026-12-25T20:15:00"
+      }
+    ]
+  },
+  "c4bf5b85f53a2921a910be2e7488456e": {
+    "time": "2026/12/25 19:54:49",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T19:55:31.587913"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T19:55:31.587913"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T19:56:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T19:59:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T20:15:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T20:16:00"
+      }
+    ]
+  },
+  "1577082e9b2e1240b817515ba64e748c": {
+    "time": "2026/12/25 20:00:39",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳥松區美山路",
+    "units": "中庄分隊",
+    "current_units": "中庄分隊",
+    "units_history": [
+      {
+        "units": "中庄分隊",
+        "timestamp": "2026-12-25T20:01:32.004097"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T20:01:32.004097"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:03:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:10:00"
+      }
+    ]
+  },
+  "1cafb41b2517d742668c34de115eb646": {
+    "time": "2026/12/25 19:59:09",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市三民區民族一路",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T20:01:32.004097"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T20:01:32.004097"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:02:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:10:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T20:21:00"
+      }
+    ]
+  },
+  "2b0f60e311d80aa5ce2fe662409d230c": {
+    "time": "2026/12/25 20:03:02",
+    "category": "緊急救護",
+    "sub_category": "其他",
+    "location": "高雄市梓官區",
+    "units": "梓官分隊",
+    "current_units": "梓官分隊",
+    "units_history": [
+      {
+        "units": "梓官分隊",
+        "timestamp": "2026-12-25T20:04:31.611828"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T20:04:31.611828"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:05:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:15:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T20:24:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T20:34:00"
+      }
+    ]
+  },
+  "29d0af98a2f2a76c929fb227fc88b254": {
+    "time": "2026/12/25 20:13:12",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市阿蓮區蓮山二路",
+    "units": "崇德駐地,阿蓮分隊",
+    "current_units": "崇德駐地,阿蓮分隊",
+    "units_history": [
+      {
+        "units": "崇德駐地",
+        "timestamp": "2026-12-25T20:15:42.464531"
+      },
+      {
+        "units": "崇德駐地,阿蓮分隊",
+        "timestamp": "2026-12-25T20:27:00"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:15:42.464531"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:24:00"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:28:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:38:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T20:42:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T20:57:00"
+      }
+    ]
+  },
+  "7d18da8b781c57e58041ca9efada0a2b": {
+    "time": "2026/12/25 20:28:47",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市仁武區",
+    "units": "鼎金分隊",
+    "current_units": "鼎金分隊",
+    "units_history": [
+      {
+        "units": "鼎金分隊",
+        "timestamp": "2026-12-25T20:30:31.914692"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T20:30:31.914692"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:32:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:37:00"
+      }
+    ]
+  },
+  "bbea16d07afd5968045688d49d91a35c": {
+    "time": "2026/12/25 20:43:15",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市前金區成功一路和旺盛街",
+    "units": "前金分隊",
+    "current_units": "前金分隊",
+    "units_history": [
+      {
+        "units": "前金分隊",
+        "timestamp": "2026-12-25T20:44:31.641652"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T20:44:31.641652"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:45:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:50:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:06:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:07:00"
+      }
+    ]
+  },
+  "7d6e57f6607cba8f60da50e1a60e8228": {
+    "time": "2026/12/25 20:44:40",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前鎮區漁港路",
+    "units": "前鎮分隊",
+    "current_units": "前鎮分隊",
+    "units_history": [
+      {
+        "units": "前鎮分隊",
+        "timestamp": "2026-12-25T20:45:31.807390"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T20:45:31.807390"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:47:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:50:00"
+      }
+    ]
+  },
+  "3ab77807715a65966da3221d985c587e": {
+    "time": "2026/12/25 20:48:39",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市大社區自由路",
+    "units": "大社分隊",
+    "current_units": "大社分隊",
+    "units_history": [
+      {
+        "units": "大社分隊",
+        "timestamp": "2026-12-25T20:49:31.817976"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T20:49:31.817976"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:52:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T20:54:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T20:59:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:11:00"
+      }
+    ]
+  },
+  "f83b02947e993928ff40d060b002c46a": {
+    "time": "2026/12/25 20:47:01",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市岡山區菜寮路",
+    "units": "岡山分隊,燕巢分隊",
+    "current_units": "岡山分隊,燕巢分隊",
+    "units_history": [
+      {
+        "units": "岡山分隊,燕巢分隊",
+        "timestamp": "2026-12-25T20:51:32.095632"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T20:51:32.095632"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T20:53:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:01:00"
+      }
+    ]
+  },
+  "97f2f39ed8de444410c0051f1a645a43": {
+    "time": "2026/12/25 21:01:27",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鳳山區",
+    "units": "鳳山分隊",
+    "current_units": "鳳山分隊",
+    "units_history": [
+      {
+        "units": "鳳山分隊",
+        "timestamp": "2026-12-25T21:02:31.936477"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:02:31.936477"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:12:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:24:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:29:00"
+      }
+    ]
+  },
+  "fb09cb5003184846ed7c6c74142743fd": {
+    "time": "2026/12/25 21:05:36",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鳥松區",
+    "units": "鳥松分隊",
+    "current_units": "鳥松分隊",
+    "units_history": [
+      {
+        "units": "鳥松分隊",
+        "timestamp": "2026-12-25T21:06:32.030751"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:06:32.030751"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:07:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:15:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:24:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:33:00"
+      }
+    ]
+  },
+  "d8df74a4b0303188c6c28c8e4ae4af18": {
+    "time": "2026/12/25 21:07:51",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前鎮區和平二路",
+    "units": "瑞隆分隊",
+    "current_units": "瑞隆分隊",
+    "units_history": [
+      {
+        "units": "瑞隆分隊",
+        "timestamp": "2026-12-25T21:08:31.977218"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:08:31.977218"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:09:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:15:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:27:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:33:00"
+      }
+    ]
+  },
+  "f810f31a7d56ba3a725385a2aedd976c": {
+    "time": "2026/12/25 21:16:32",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鼓山區",
+    "units": "左營分隊",
+    "current_units": "左營分隊",
+    "units_history": [
+      {
+        "units": "左營分隊",
+        "timestamp": "2026-12-25T21:17:32.102323"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:17:32.102323"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:18:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:01:00"
+      }
+    ]
+  },
+  "f9d2be0b6ff373ea64e7cf16d3bd3850": {
+    "time": "2026/12/25 21:17:09",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市苓雅區三多三路",
+    "units": "成功分隊",
+    "current_units": "成功分隊",
+    "units_history": [
+      {
+        "units": "成功分隊",
+        "timestamp": "2026-12-25T21:18:31.966232"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:18:31.966232"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:20:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:25:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:30:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:34:00"
+      }
+    ]
+  },
+  "083f36e018bdabdfa972c286b070e7ce": {
+    "time": "2026/12/25 21:17:36",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市林園區",
+    "units": "林園分隊",
+    "current_units": "林園分隊",
+    "units_history": [
+      {
+        "units": "林園分隊",
+        "timestamp": "2026-12-25T21:19:32.098717"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:19:32.098717"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:21:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:26:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:31:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:40:00"
+      }
+    ]
+  },
+  "3ca9b5725711557e420c504cd53cf3ab": {
+    "time": "2026/12/25 21:24:25",
+    "category": "緊急救護",
+    "sub_category": "路倒",
+    "location": "高雄市三民區南華路",
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-25T21:25:32.046895"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:25:32.046895"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:26:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:31:00"
+      }
+    ]
+  },
+  "b98df6bb7e040e061339db52ede08326": {
+    "time": "2026/12/25 21:26:19",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市大社區",
+    "units": "大社分隊",
+    "current_units": "大社分隊",
+    "units_history": [
+      {
+        "units": "大社分隊",
+        "timestamp": "2026-12-25T21:27:32.181721"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:27:32.181721"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:30:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:33:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:46:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:56:00"
+      }
+    ]
+  },
+  "63adcb1bc86cdef583d06649b51621c8": {
+    "time": "2026/12/25 21:27:54",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市苓雅區三多一路和武嶺街",
+    "units": "苓雅分隊",
+    "current_units": "苓雅分隊",
+    "units_history": [
+      {
+        "units": "苓雅分隊",
+        "timestamp": "2026-12-25T21:28:32.160518"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:28:32.160518"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:29:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:31:00"
+      }
+    ]
+  },
+  "5174f0ef3d5388ff21c8e1b6f7d2cee9": {
+    "time": "2026/12/25 21:30:26",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鳳山區三多一路",
+    "units": "苓雅分隊",
+    "current_units": "苓雅分隊",
+    "units_history": [
+      {
+        "units": "苓雅分隊",
+        "timestamp": "2026-12-25T21:31:32.101794"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:31:32.101794"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:32:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:38:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:48:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:50:00"
+      }
+    ]
+  },
+  "841ef6e9a02f30d033ef77e028b1f82b": {
+    "time": "2026/12/25 21:31:52",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前鎮區",
+    "units": "前鎮分隊",
+    "current_units": "前鎮分隊",
+    "units_history": [
+      {
+        "units": "前鎮分隊",
+        "timestamp": "2026-12-25T21:32:32.204157"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:32:32.204157"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:35:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:40:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T21:43:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T21:52:00"
+      }
+    ]
+  },
+  "79ce1fd1547f6e919aa2a2222d110ac4": {
+    "time": "2026/12/25 21:41:10",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市鼓山區鼓山三路",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T21:42:31.389786"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:42:31.389786"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:45:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:48:00"
+      }
+    ]
+  },
+  "47b8abb73e0d4dc8c902b8627a042357": {
+    "time": "2026/12/25 21:41:53",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市新興區",
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-25T21:43:31.305849"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:43:31.305849"
+      }
+    ]
+  },
+  "81c80826f04b379931ce6734d598f706": {
+    "time": "2026/12/25 21:50:50",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市左營區裕誠路",
+    "units": "鼎金分隊",
+    "current_units": "鼎金分隊",
+    "units_history": [
+      {
+        "units": "鼎金分隊",
+        "timestamp": "2026-12-25T21:51:31.396991"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T21:51:31.396991"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T21:53:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T21:57:00"
+      }
+    ]
+  },
+  "45277c783a2ba9a737ad68a140e571e5": {
+    "time": "2026/12/25 22:03:02",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市楠梓區右昌街",
+    "units": "右昌分隊",
+    "current_units": "右昌分隊",
+    "units_history": [
+      {
+        "units": "右昌分隊",
+        "timestamp": "2026-12-25T22:03:31.653409"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:03:31.653409"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:04:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:07:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:13:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T22:17:00"
+      }
+    ]
+  },
+  "2f21dc497291796e2480788935966ec2": {
+    "time": "2026/12/25 22:04:28",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市永安區",
+    "units": "永安分隊",
+    "current_units": "永安分隊",
+    "units_history": [
+      {
+        "units": "永安分隊",
+        "timestamp": "2026-12-25T22:05:31.559448"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:05:31.559448"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:06:00"
+      }
+    ]
+  },
+  "1cdcea6b935efad9619d10efbb62cdf1": {
+    "time": "2026/12/25 22:04:09",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T22:05:31.559448"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:05:31.559448"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:09:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:17:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T22:23:00"
+      }
+    ]
+  },
+  "654e49fa587da3234b1386094cd290ac": {
+    "time": "2026/12/25 22:05:19",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市楠梓區惠民路",
+    "units": "右昌分隊,橋頭分隊",
+    "current_units": "右昌分隊,橋頭分隊",
+    "units_history": [
+      {
+        "units": "右昌分隊,橋頭分隊",
+        "timestamp": "2026-12-25T22:06:31.432845"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:06:31.432845"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:10:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:21:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T22:25:00"
+      }
+    ]
+  },
+  "81c41d096e63e80f31d5c994d0fe7469": {
+    "time": "2026/12/25 22:18:56",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市路竹區中興路",
+    "units": "路竹分隊",
+    "current_units": "路竹分隊",
+    "units_history": [
+      {
+        "units": "路竹分隊",
+        "timestamp": "2026-12-25T22:19:31.462481"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:19:31.462481"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:21:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:23:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:36:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T22:41:00"
+      }
+    ]
+  },
+  "f749bc90c27fbff3143ff6ce177bd0a3": {
+    "time": "2026/12/25 22:19:49",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市仁武區",
+    "units": "仁武分隊",
+    "current_units": "仁武分隊",
+    "units_history": [
+      {
+        "units": "仁武分隊",
+        "timestamp": "2026-12-25T22:20:31.616625"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:20:31.616625"
+      }
+    ]
+  },
+  "16db655c5b623636ac087d5fea51f7d1": {
+    "time": "2026/12/25 22:19:49",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市仁武區澄仁東街",
+    "units": "仁武分隊",
+    "current_units": "仁武分隊",
+    "units_history": [
+      {
+        "units": "仁武分隊",
+        "timestamp": "2026-12-25T22:21:31.552164"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:21:31.552164"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:22:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:28:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:40:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T22:46:00"
+      }
+    ]
+  },
+  "5a06531e1a5c6f9a5868897e928b5d67": {
+    "time": "2026/12/25 22:23:39",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市湖內區中山路",
+    "units": "路竹分隊",
+    "current_units": "路竹分隊",
+    "units_history": [
+      {
+        "units": "路竹分隊",
+        "timestamp": "2026-12-25T22:25:31.586331"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:25:31.586331"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:28:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:31:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:43:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T22:51:00"
+      }
+    ]
+  },
+  "4aba8bc17efd1ece28f5ed236d2b9970": {
+    "time": "2026/12/25 22:28:13",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市林園區鳳芸路",
+    "units": "林園分隊",
+    "current_units": "林園分隊",
+    "units_history": [
+      {
+        "units": "林園分隊",
+        "timestamp": "2026-12-25T22:29:31.578769"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:29:31.578769"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:30:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:36:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:49:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:00:00"
+      }
+    ]
+  },
+  "7918bf36fc66ee58fd9f25eed11da3f2": {
+    "time": "2026/12/25 22:29:25",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市左營區",
+    "units": "左營分隊",
+    "current_units": "左營分隊",
+    "units_history": [
+      {
+        "units": "左營分隊",
+        "timestamp": "2026-12-25T22:30:32.080931"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:30:32.080931"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:35:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:40:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:58:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:06:00"
+      }
+    ]
+  },
+  "7420aed5ec53cecd6398f6fd3b839a56": {
+    "time": "2026/12/25 22:37:16",
+    "category": "緊急救護",
+    "sub_category": "其他",
+    "location": "高雄市鼓山區",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T22:38:31.631812"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:38:31.631812"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:41:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:44:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:47:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T22:48:00"
+      }
+    ]
+  },
+  "1e464ea220f02bbf034e3e1b50ae2885": {
+    "time": "2026/12/25 22:41:21",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市仁武區八德二路",
+    "units": "新莊分隊",
+    "current_units": "新莊分隊",
+    "units_history": [
+      {
+        "units": "新莊分隊",
+        "timestamp": "2026-12-25T22:42:31.779856"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:42:31.779856"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:45:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:49:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T22:53:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:00:00"
+      }
+    ]
+  },
+  "7e24564f95f2aaaa48fa9a21804bec30": {
+    "time": "2026/12/25 22:47:03",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市前鎮區",
+    "units": "五甲分隊",
+    "current_units": "五甲分隊",
+    "units_history": [
+      {
+        "units": "五甲分隊",
+        "timestamp": "2026-12-25T22:47:31.758043"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:47:31.758043"
+      }
+    ]
+  },
+  "85c6324fa65d6e7819543e5c318fc855": {
+    "time": "2026/12/25 22:47:03",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市前鎮區瑞隆路",
+    "units": "五甲分隊",
+    "current_units": "五甲分隊",
+    "units_history": [
+      {
+        "units": "五甲分隊",
+        "timestamp": "2026-12-25T22:48:31.833435"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:48:31.833435"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:49:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:55:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:03:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:14:00"
+      }
+    ]
+  },
+  "44b45d73605b87f6e6d71d0a71460e28": {
+    "time": "2026/12/25 22:48:49",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市新興區",
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-25T22:49:31.719961"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:49:31.719961"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T22:50:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T22:53:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:06:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:15:00"
+      }
+    ]
+  },
+  "052f033a30f725ac713d69aa027b0c8f": {
+    "time": "2026/12/25 22:49:10",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鼓山區",
+    "units": "",
+    "current_units": "",
+    "units_history": [
+      {
+        "units": "",
+        "timestamp": "2026-12-25T22:51:31.877034"
+      }
+    ],
+    "current_status": "已受理",
+    "status_history": [
+      {
+        "status": "已受理",
+        "timestamp": "2026-12-25T22:51:31.877034"
+      }
+    ]
+  },
+  "8130aa9799efbfafcdc0fb787c837d3e": {
+    "time": "2026/12/25 22:54:23",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市大寮區",
+    "units": "大寮分隊",
+    "current_units": "大寮分隊",
+    "units_history": [
+      {
+        "units": "大寮分隊",
+        "timestamp": "2026-12-25T22:55:31.846562"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T22:55:31.846562"
+      }
+    ]
+  },
+  "fedf36a4bb7c61a3848e68ebcb83f081": {
+    "time": "2026/12/25 22:59:27",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市鹽埕區",
+    "units": "鼓山分隊",
+    "current_units": "鼓山分隊",
+    "units_history": [
+      {
+        "units": "鼓山分隊",
+        "timestamp": "2026-12-25T23:00:31.874678"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:00:31.874678"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:02:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:06:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:15:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:21:00"
+      }
+    ]
+  },
+  "92afbb3fd0646d5cf35734d20c7528d7": {
+    "time": "2026/12/25 23:10:01",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T23:10:31.962120"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:10:31.962120"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:12:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:15:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:29:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:31:00"
+      }
+    ]
+  },
+  "f4602a929b1bd08dd45d5cdaaa499061": {
+    "time": "2026/12/25 23:11:09",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市彌陀區中正南路",
+    "units": "彌陀分隊",
+    "current_units": "彌陀分隊",
+    "units_history": [
+      {
+        "units": "彌陀分隊",
+        "timestamp": "2026-12-25T23:11:32.028042"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:11:32.028042"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:12:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:16:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:29:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:37:00"
+      }
+    ]
+  },
+  "5350dd27278f4fda27fbe8fb282bdbf0": {
+    "time": "2026/12/25 23:20:15",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前金區中華三路",
+    "units": "前金分隊",
+    "current_units": "前金分隊",
+    "units_history": [
+      {
+        "units": "前金分隊",
+        "timestamp": "2026-12-25T23:21:32.009637"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:21:32.009637"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:24:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:26:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:35:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:37:00"
+      }
+    ]
+  },
+  "ad8afbcf3aff65a7805d0f69adbd4a2d": {
+    "time": "2026/12/25 23:21:58",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-25T23:23:32.038601"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:23:32.038601"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:24:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:27:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:36:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:40:00"
+      }
+    ]
+  },
+  "939037349eeec58a34fe5020938751e1": {
+    "time": "2026/12/25 23:22:51",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市大樹區中興西路",
+    "units": "大樹分隊",
+    "current_units": "大樹分隊",
+    "units_history": [
+      {
+        "units": "大樹分隊",
+        "timestamp": "2026-12-25T23:24:31.962183"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:24:31.962183"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:27:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:32:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T00:02:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T00:18:00"
+      }
+    ]
+  },
+  "6d5703f9eec467a44fa6e8ac5e06c956": {
+    "time": "2026/12/25 23:25:46",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市楠梓區",
+    "units": "右昌分隊",
+    "current_units": "右昌分隊",
+    "units_history": [
+      {
+        "units": "右昌分隊",
+        "timestamp": "2026-12-25T23:26:32.178500"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:26:32.178500"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:27:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:33:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:34:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:40:00"
+      }
+    ]
+  },
+  "2dbe688f76dfca691f8ec18f6d86a760": {
+    "time": "2026/12/25 23:27:39",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市旗津區旗津三路",
+    "units": "旗津分隊",
+    "current_units": "旗津分隊",
+    "units_history": [
+      {
+        "units": "旗津分隊",
+        "timestamp": "2026-12-25T23:28:32.341386"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:28:32.341386"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:31:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:36:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:39:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:46:00"
+      }
+    ]
+  },
+  "fe26139805b3eb6db4246c4d4e37299b": {
+    "time": "2026/12/25 23:31:52",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市三民區",
+    "units": "中華分隊",
+    "current_units": "中華分隊",
+    "units_history": [
+      {
+        "units": "中華分隊",
+        "timestamp": "2026-12-25T23:32:32.154514"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:32:32.154514"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:34:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:39:00"
+      }
+    ]
+  },
+  "b0a9133f3a7c56eff0992114415b0e7b": {
+    "time": "2026/12/25 23:32:12",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市旗山區旗甲路",
+    "units": "杉林分隊",
+    "current_units": "杉林分隊",
+    "units_history": [
+      {
+        "units": "杉林分隊",
+        "timestamp": "2026-12-25T23:33:32.107174"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:33:32.107174"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:34:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:40:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:48:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:58:00"
+      }
+    ]
+  },
+  "0b1133906130aeb3879b25569cb37875": {
+    "time": "2026/12/25 23:33:07",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市路竹區",
+    "units": "路竹分隊",
+    "current_units": "路竹分隊",
+    "units_history": [
+      {
+        "units": "路竹分隊",
+        "timestamp": "2026-12-25T23:34:32.067036"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:34:32.067036"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:36:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:40:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-25T23:53:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-25T23:56:00"
+      }
+    ]
+  },
+  "ae155486291715610c0bb81059eeff32": {
+    "time": "2026/12/25 23:31:38",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市苓雅區",
+    "units": "苓雅分隊",
+    "current_units": "苓雅分隊",
+    "units_history": [
+      {
+        "units": "苓雅分隊",
+        "timestamp": "2026-12-25T23:36:32.084950"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:36:32.084950"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:37:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:44:00"
+      }
+    ]
+  },
+  "d4572f69753862fe29b54a1e7f417030": {
+    "time": "2026/12/25 23:45:43",
+    "category": "緊急救護",
+    "sub_category": "急病",
+    "location": "高雄市仁武區",
+    "units": "仁武分隊",
+    "current_units": "仁武分隊",
+    "units_history": [
+      {
+        "units": "仁武分隊",
+        "timestamp": "2026-12-25T23:46:31.411913"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:46:31.411913"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:47:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:52:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T00:00:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T00:08:00"
+      }
+    ]
+  },
+  "d76946ef983fcba96434f17cce324380": {
+    "time": "2026/12/25 23:49:43",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市前鎮區中華五路",
+    "units": "成功分隊",
+    "current_units": "成功分隊",
+    "units_history": [
+      {
+        "units": "成功分隊",
+        "timestamp": "2026-12-25T23:50:31.303156"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:50:31.303156"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:53:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:55:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T00:02:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T00:12:00"
+      }
+    ]
+  },
+  "8f5c274eb12b26ca2dab0960d9e7d82d": {
+    "time": "2026/12/25 23:52:13",
+    "category": "緊急救護",
+    "sub_category": "車禍",
+    "location": "高雄市湖內區中山路",
+    "units": "湖內分隊",
+    "current_units": "湖內分隊",
+    "units_history": [
+      {
+        "units": "湖內分隊",
+        "timestamp": "2026-12-25T23:53:31.525670"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:53:31.525670"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:54:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-25T23:58:00"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T00:10:00"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T00:21:00"
+      }
+    ]
+  },
+  "11823cfd0b6ae73486b99ca2fd13a230": {
+    "time": "2026/12/25 23:53:51",
+    "category": "緊急救護",
+    "sub_category": "創傷",
+    "location": "高雄市新興區河南一路",
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-25T23:55:31.389071"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-25T23:55:31.389071"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-25T23:56:00"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T00:00:00"
       }
     ]
   }
