@@ -6284,7 +6284,7 @@
         "timestamp": "2026-12-26T09:01"
       }
     ],
-    "current_status": "已到院",
+    "current_status": "送醫中",
     "status_history": [
       {
         "status": "已派遣",
@@ -6305,6 +6305,10 @@
       {
         "status": "已到院",
         "timestamp": "2026-12-26T09:20"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:37"
       }
     ],
     "location_history": [
@@ -6959,7 +6963,7 @@
         "timestamp": "2026-12-26T09:41"
       }
     ],
-    "current_status": "送醫中",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -6976,6 +6980,10 @@
       {
         "status": "送醫中",
         "timestamp": "2026-12-26T10:05"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T10:18"
       }
     ],
     "location_history": [
@@ -7163,7 +7171,7 @@
         "timestamp": "2026-12-26T09:57"
       }
     ],
-    "current_status": "送醫中",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -7180,6 +7188,10 @@
       {
         "status": "送醫中",
         "timestamp": "2026-12-26T10:10"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T10:18"
       }
     ],
     "location_history": [
@@ -7214,7 +7226,7 @@
         "timestamp": "2026-12-26T10:03"
       }
     ],
-    "current_status": "送醫中",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -7231,6 +7243,10 @@
       {
         "status": "送醫中",
         "timestamp": "2026-12-26T10:16"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T10:23"
       }
     ],
     "location_history": [
@@ -7265,7 +7281,7 @@
         "timestamp": "2026-12-26T10:08"
       }
     ],
-    "current_status": "送醫中",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -7282,6 +7298,10 @@
       {
         "status": "送醫中",
         "timestamp": "2026-12-26T10:16"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T10:32"
       }
     ],
     "location_history": [
@@ -7316,7 +7336,7 @@
         "timestamp": "2026-12-26T10:12"
       }
     ],
-    "current_status": "已到達",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -7329,6 +7349,14 @@
       {
         "status": "已到達",
         "timestamp": "2026-12-26T10:16"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:23"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T10:28"
       }
     ],
     "location_history": [
@@ -7363,7 +7391,7 @@
         "timestamp": "2026-12-26T10:14"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已到院",
     "status_history": [
       {
         "status": "已派遣",
@@ -7372,6 +7400,18 @@
       {
         "status": "已出動",
         "timestamp": "2026-12-26T10:16"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:21"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:26"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T10:32"
       }
     ],
     "location_history": [
@@ -7701,6 +7741,762 @@
       {
         "sub_category": "車禍",
         "timestamp": "2026-12-26T09:29"
+      }
+    ]
+  },
+  "e434cd562cd3f3d6954e67357f3ec05e": {
+    "time": "2026/12/26 10:20:00",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:20"
+      }
+    ],
+    "sub_category": "急病",
+    "sub_category_history": [
+      {
+        "sub_category": "急病",
+        "timestamp": "2026-12-26T10:20"
+      }
+    ],
+    "location": "高雄市茄萣區",
+    "location_history": [
+      {
+        "location": "高雄市茄萣區",
+        "timestamp": "2026-12-26T10:20"
+      }
+    ],
+    "units": "茄萣分隊",
+    "current_units": "茄萣分隊",
+    "units_history": [
+      {
+        "units": "茄萣分隊",
+        "timestamp": "2026-12-26T10:20"
+      }
+    ],
+    "current_status": "送醫中",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:20"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:22"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:24"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:31"
+      }
+    ]
+  },
+  "f2e65e4847a5b1d9feb299f4c600303f": {
+    "time": "2026/12/26 10:22:33",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:23"
+      }
+    ],
+    "sub_category": "急病",
+    "sub_category_history": [
+      {
+        "sub_category": "急病",
+        "timestamp": "2026-12-26T10:23"
+      }
+    ],
+    "location": "高雄市鳳山區",
+    "location_history": [
+      {
+        "location": "高雄市鳳山區",
+        "timestamp": "2026-12-26T10:23"
+      }
+    ],
+    "units": "中庄分隊",
+    "current_units": "中庄分隊",
+    "units_history": [
+      {
+        "units": "中庄分隊",
+        "timestamp": "2026-12-26T10:23"
+      }
+    ],
+    "current_status": "送醫中",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:23"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:24"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:29"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ]
+  },
+  "1965ec0918289c6e7fa932918871e752": {
+    "time": "2026/12/26 10:24:05",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:24"
+      }
+    ],
+    "sub_category": "車禍",
+    "sub_category_history": [
+      {
+        "sub_category": "車禍",
+        "timestamp": "2026-12-26T10:24"
+      }
+    ],
+    "location": "高雄市新興區林森一路",
+    "location_history": [
+      {
+        "location": "高雄市新興區林森一路",
+        "timestamp": "2026-12-26T10:24"
+      }
+    ],
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-26T10:24"
+      }
+    ],
+    "current_status": "已到院",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:24"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:25"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:27"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:30"
+      },
+      {
+        "status": "已到院",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ]
+  },
+  "8786ba83775ac9f4fcc7b1f045c42b8a": {
+    "time": "2026/12/26 10:23:03",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:24"
+      }
+    ],
+    "sub_category": "車禍",
+    "sub_category_history": [
+      {
+        "sub_category": "車禍",
+        "timestamp": "2026-12-26T10:24"
+      }
+    ],
+    "location": "高雄市苓雅區英祥街",
+    "location_history": [
+      {
+        "location": "高雄市苓雅區英祥街",
+        "timestamp": "2026-12-26T10:24"
+      }
+    ],
+    "units": "苓雅分隊",
+    "current_units": "苓雅分隊",
+    "units_history": [
+      {
+        "units": "苓雅分隊",
+        "timestamp": "2026-12-26T10:24"
+      }
+    ],
+    "current_status": "送醫中",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:24"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:30"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:39"
+      }
+    ]
+  },
+  "5c6e658c0da8e28d7bb4a2fb2caeeaf6": {
+    "time": "2026/12/26 10:24:54",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:25"
+      }
+    ],
+    "sub_category": "車禍",
+    "sub_category_history": [
+      {
+        "sub_category": "車禍",
+        "timestamp": "2026-12-26T10:25"
+      }
+    ],
+    "location": "高雄市鳳山區文英路",
+    "location_history": [
+      {
+        "location": "高雄市鳳山區文英路",
+        "timestamp": "2026-12-26T10:25"
+      }
+    ],
+    "units": "鳥松分隊",
+    "current_units": "鳥松分隊",
+    "units_history": [
+      {
+        "units": "鳥松分隊",
+        "timestamp": "2026-12-26T10:25"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:25"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:26"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ]
+  },
+  "0e6f9b70a012120c61993a33876fb5b9": {
+    "time": "2026/12/26 10:24:20",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:25"
+      }
+    ],
+    "sub_category": "急病",
+    "sub_category_history": [
+      {
+        "sub_category": "急病",
+        "timestamp": "2026-12-26T10:25"
+      }
+    ],
+    "location": "高雄市鳳山區",
+    "location_history": [
+      {
+        "location": "高雄市鳳山區",
+        "timestamp": "2026-12-26T10:25"
+      }
+    ],
+    "units": "瑞隆分隊",
+    "current_units": "瑞隆分隊",
+    "units_history": [
+      {
+        "units": "瑞隆分隊",
+        "timestamp": "2026-12-26T10:25"
+      }
+    ],
+    "current_status": "送醫中",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:25"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:26"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:30"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:39"
+      }
+    ]
+  },
+  "b1c49d5c0e890c9f59d614a954ceedbe": {
+    "time": "2026/12/26 10:27:44",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:28"
+      }
+    ],
+    "sub_category": "急病",
+    "sub_category_history": [
+      {
+        "sub_category": "急病",
+        "timestamp": "2026-12-26T10:28"
+      }
+    ],
+    "location": "高雄市大寮區",
+    "location_history": [
+      {
+        "location": "高雄市大寮區",
+        "timestamp": "2026-12-26T10:28"
+      }
+    ],
+    "units": "大寮分隊",
+    "current_units": "大寮分隊",
+    "units_history": [
+      {
+        "units": "大寮分隊",
+        "timestamp": "2026-12-26T10:28"
+      }
+    ],
+    "current_status": "送醫中",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:28"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:31"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:40"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:45"
+      }
+    ]
+  },
+  "a78a421a4517a3d9dc8e173fe67f53cd": {
+    "time": "2026/12/26 10:31:05",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:31"
+      }
+    ],
+    "sub_category": "急病",
+    "sub_category_history": [
+      {
+        "sub_category": "急病",
+        "timestamp": "2026-12-26T10:31"
+      }
+    ],
+    "location": "高雄市橋頭區",
+    "location_history": [
+      {
+        "location": "高雄市橋頭區",
+        "timestamp": "2026-12-26T10:31"
+      }
+    ],
+    "units": "岡山分隊",
+    "current_units": "岡山分隊",
+    "units_history": [
+      {
+        "units": "岡山分隊",
+        "timestamp": "2026-12-26T10:31"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:31"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:33"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:39"
+      }
+    ]
+  },
+  "9d127c95978823a44a4c50bfe71352c3": {
+    "time": "2026/12/26 10:32:49",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ],
+    "sub_category": "急病",
+    "sub_category_history": [
+      {
+        "sub_category": "急病",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ],
+    "location": "高雄市苓雅區",
+    "location_history": [
+      {
+        "location": "高雄市苓雅區",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ],
+    "units": "新興分隊",
+    "current_units": "新興分隊",
+    "units_history": [
+      {
+        "units": "新興分隊",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:33"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:34"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:41"
+      }
+    ]
+  },
+  "ee56bb4c42604864f7835e0e58c07b99": {
+    "time": "2026/12/26 10:32:32",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ],
+    "sub_category": "車禍",
+    "sub_category_history": [
+      {
+        "sub_category": "車禍",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ],
+    "location": "高雄市小港區高鳳路",
+    "location_history": [
+      {
+        "location": "高雄市小港區高鳳路",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ],
+    "units": "高桂分隊",
+    "current_units": "高桂分隊",
+    "units_history": [
+      {
+        "units": "高桂分隊",
+        "timestamp": "2026-12-26T10:33"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:33"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:38"
+      }
+    ]
+  },
+  "5586d340572ae7254ad8eb3af6dc4881": {
+    "time": "2026/12/26 10:34:06",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:35"
+      }
+    ],
+    "sub_category": "急病",
+    "sub_category_history": [
+      {
+        "sub_category": "急病",
+        "timestamp": "2026-12-26T10:35"
+      }
+    ],
+    "location": "高雄市林園區",
+    "location_history": [
+      {
+        "location": "高雄市林園區",
+        "timestamp": "2026-12-26T10:35"
+      }
+    ],
+    "units": "林園分隊",
+    "current_units": "林園分隊",
+    "units_history": [
+      {
+        "units": "林園分隊",
+        "timestamp": "2026-12-26T10:35"
+      }
+    ],
+    "current_status": "送醫中",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:35"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:36"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:38"
+      },
+      {
+        "status": "送醫中",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ]
+  },
+  "feacba3712ee93e2dc2c0f748fbbe39b": {
+    "time": "2026/12/26 10:39:30",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ],
+    "sub_category": "急病",
+    "sub_category_history": [
+      {
+        "sub_category": "急病",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ],
+    "location": "高雄市鳳山區",
+    "location_history": [
+      {
+        "location": "高雄市鳳山區",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ],
+    "units": "五甲分隊",
+    "current_units": "五甲分隊",
+    "units_history": [
+      {
+        "units": "五甲分隊",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:40"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:42"
+      }
+    ]
+  },
+  "5ea6ece4a11f5ab7b52df4d465c7cb87": {
+    "time": "2026/12/26 10:39:01",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ],
+    "sub_category": "創傷",
+    "sub_category_history": [
+      {
+        "sub_category": "創傷",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ],
+    "location": "高雄市鳳山區福德街",
+    "location_history": [
+      {
+        "location": "高雄市鳳山區福德街",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ],
+    "units": "前鎮分隊",
+    "current_units": "前鎮分隊",
+    "units_history": [
+      {
+        "units": "前鎮分隊",
+        "timestamp": "2026-12-26T10:40"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:40"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:42"
+      }
+    ]
+  },
+  "edd4e3af1b78ffcc74296e8cb5282859": {
+    "time": "2026/12/26 10:41:53",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:42"
+      }
+    ],
+    "sub_category": "車禍",
+    "sub_category_history": [
+      {
+        "sub_category": "車禍",
+        "timestamp": "2026-12-26T10:42"
+      }
+    ],
+    "location": "高雄市三民區灣中街",
+    "location_history": [
+      {
+        "location": "高雄市三民區灣中街",
+        "timestamp": "2026-12-26T10:42"
+      }
+    ],
+    "units": "大昌分隊",
+    "current_units": "大昌分隊",
+    "units_history": [
+      {
+        "units": "大昌分隊",
+        "timestamp": "2026-12-26T10:42"
+      }
+    ],
+    "current_status": "已到達",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:42"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:43"
+      },
+      {
+        "status": "已到達",
+        "timestamp": "2026-12-26T10:45"
+      }
+    ]
+  },
+  "c68c62669bdc0b15d13b55bc1d68879e": {
+    "time": "2026/12/26 10:43:18",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ],
+    "sub_category": "車禍",
+    "sub_category_history": [
+      {
+        "sub_category": "車禍",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ],
+    "location": "高雄市左營區曾子路",
+    "location_history": [
+      {
+        "location": "高雄市左營區曾子路",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ],
+    "units": "新莊分隊",
+    "current_units": "新莊分隊",
+    "units_history": [
+      {
+        "units": "新莊分隊",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ],
+    "current_status": "已派遣",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ]
+  },
+  "226aa7af4fa75e2d038a2117a8997314": {
+    "time": "2026/12/26 10:42:31",
+    "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ],
+    "sub_category": "車禍",
+    "sub_category_history": [
+      {
+        "sub_category": "車禍",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ],
+    "location": "高雄市左營區曾子路",
+    "location_history": [
+      {
+        "location": "高雄市左營區曾子路",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ],
+    "units": "新莊分隊",
+    "current_units": "新莊分隊",
+    "units_history": [
+      {
+        "units": "新莊分隊",
+        "timestamp": "2026-12-26T10:43"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-26T10:43"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-26T10:45"
       }
     ]
   }
