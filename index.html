@@ -226,6 +226,31 @@
             box-shadow: 0 2px 6px rgba(211, 47, 47, 0.25);
         }
 
+        .crawler-status {
+            display: flex;
+            align-items: center;
+            background: #999999;
+            padding: 10px 5px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            font-size: 0.95em;
+			font-weight: bold;
+			color: white;
+        }
+		
+        .crawler-status::before {
+            content: "";
+            flex: none;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--status-color);
+			font-weight: bold;
+        }
+        .crawler-status.ok { background: #1E7E34; color: #FFFFFF}
+        .crawler-status.warn { background: #9A6700; color: #FFFFFF}
+        .crawler-status.error { background: #CB2333; color: #FFFFFF}
+
         @media screen and (max-width: 768px) {
             .controls {
                 flex-direction: column;
@@ -307,6 +332,8 @@
 		<br>
 		<a href="https://info.flagcounter.com/qG5C"><img src="https://s05.flagcounter.com/count/qG5C/bg_FFF3CD/txt_856404/border_FFF3CD/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Free counters!" border="0"></a>
 	</div>
+
+    <div id="crawlerStatus" class="crawler-status" role="status">正在取得爬蟲狀態...</div>
 
     <div class="controls">
         <label for="datePicker" class="query-label">以日期查詢：</label>
@@ -390,6 +417,57 @@
         renderTable(data, `目前顯示區間：${dateStr}`);
     }
 
+    const WARN_MINUTES = 5;
+    const ERROR_MINUTES = 20;
+    let crawlerStatus = null;
+
+    function formatAge(minutes) {
+        if (minutes < 1) return '不到 1 分鐘前';
+        if (minutes < 60) return `${Math.floor(minutes)} 分鐘前`;
+        if (minutes < 1440) return `${Math.floor(minutes / 60)} 小時 ${Math.floor(minutes % 60)} 分鐘前`;
+        return `${Math.floor(minutes / 1440)} 天 ${Math.floor(minutes % 1440 / 60)} 小時前`;
+    }
+
+    function renderCrawlerStatus() {
+        const box = document.getElementById('crawlerStatus');
+        const minutesSince = t => t ? Math.max(0, (Date.now() - new Date(t)) / 60000) : Infinity;
+
+        if (!crawlerStatus) {
+            box.className = 'crawler-status';
+            box.innerText = '無法取得爬蟲狀態';
+            return;
+        }
+
+        const successAge = minutesSince(crawlerStatus.last_success);
+        const attemptAge = minutesSince(crawlerStatus.last_attempt);
+        const lastText = crawlerStatus.last_success
+            ? `資料更新時間: ${formatAge(successAge)} (${new Date(crawlerStatus.last_success).toLocaleString('zh-TW', {
+                timeZone: 'Asia/Taipei', hour12: false, month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit'
+            })})`
+            : '無成功紀錄';
+
+        if (successAge <= WARN_MINUTES) {
+            box.className = 'crawler-status ok';
+            box.innerText = `爬蟲正常，${lastText}`;
+            return;
+        }
+        
+        const reason = attemptAge <= WARN_MINUTES ? '資料上游異常' : '爬蟲異常';
+        box.className = 'crawler-status ' + (successAge > ERROR_MINUTES ? 'error' : 'warn');
+        box.innerText = `${reason}，${lastText}`;
+    }
+
+    async function updateCrawlerStatus() {
+        try {
+            const response = await fetch(`${dataFolder}status.json?_=${Date.now()}`);
+            if (!response.ok) throw new Error(response.status);
+            crawlerStatus = await response.json();
+        } catch (error) {
+            console.warn('無法取得爬蟲狀態', error);
+        }
+        renderCrawlerStatus();
+    }
+
 	function renderTable(dataObj, statusText) {
         const tbody = document.getElementById('eventBody');
         tbody.innerHTML = ''; 
@@ -444,11 +522,59 @@
             }
 
             // 渲染資料 (包含高雄特有的 sub_category)
+            // 案類時間軸 (很少變動，有變動過才顯示)
+            let categoryHtml = event.category || '';
+            if (event.category_history && event.category_history.length > 1) {
+                categoryHtml = '<ul class="history-list">' + event.category_history.map(hist => {
+                    const timeStr = new Date(hist.timestamp).toLocaleTimeString('zh-TW', { 
+                        hour12: false, 
+                        hour: '2-digit', 
+                        minute: '2-digit' 
+                    });
+                    return `<li class="history-item">
+                                <span class="time-badge">${timeStr}</span> 
+                                <span style="white-space: nowrap;">${hist.category}</span>
+                            </li>`;
+                }).join('') + '</ul>';
+            }
+
+            // 案別時間軸
+            let subCategoryHtml = event.sub_category || '';
+            if (event.sub_category_history && event.sub_category_history.length > 0) {
+                subCategoryHtml = '<ul class="history-list">' + event.sub_category_history.map(hist => {
+                    const timeStr = new Date(hist.timestamp).toLocaleTimeString('zh-TW', { 
+                        hour12: false, 
+                        hour: '2-digit', 
+                        minute: '2-digit' 
+                    });
+                    return `<li class="history-item">
+                                <span class="time-badge">${timeStr}</span> 
+                                <span style="min-width: 4em;">${hist.sub_category}</span>
+                            </li>`;
+                }).join('') + '</ul>';
+            }
+
+            // 發生地點時間軸
+            let locationHtml = event.location;
+            if (event.location_history && event.location_history.length > 0) {
+                locationHtml = '<ul class="history-list">' + event.location_history.map(hist => {
+                    const timeStr = new Date(hist.timestamp).toLocaleTimeString('zh-TW', { 
+                        hour12: false, 
+                        hour: '2-digit', 
+                        minute: '2-digit' 
+                    });
+                    return `<li class="history-item">
+                                <span class="time-badge">${timeStr}</span> 
+                                <span>${hist.location}</span>
+                            </li>`;
+                }).join('') + '</ul>';
+            }
+
             tr.innerHTML = `
                 <td data-label="受理時間">${event.time}</td>
-                <td data-label="案類">${event.category}</td>
-                <td data-label="案別">${event.sub_category || ''}</td>
-                <td data-label="發生地點">${event.location}</td>
+                <td data-label="案類">${categoryHtml}</td>
+                <td data-label="案別">${subCategoryHtml}</td>
+                <td data-label="發生地點">${locationHtml}</td>
                 <td data-label="派遣分隊">${unitsHtml}</td>
                 <td data-label="狀態" class="status-highlight">${event.current_status || event.status || ''}</td>
                 <td data-label="時間軸"><ul class="history-list">${statusHistoryHtml}</ul></td>
@@ -457,7 +583,11 @@
         });
     }
 
-    window.onload = loadDefaultView;
+    window.onload = () => {
+        loadDefaultView();
+        updateCrawlerStatus();
+        setInterval(updateCrawlerStatus, 60000);
+    };
 </script>
 </body>
 </html>
