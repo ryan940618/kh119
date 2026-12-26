@@ -540,7 +540,7 @@
 
             // 案別時間軸
             let subCategoryHtml = event.sub_category || '';
-            if (event.sub_category_history && event.sub_category_history.length > 0) {
+            if (event.sub_category_history && event.sub_category_history.length > 1) {
                 subCategoryHtml = '<ul class="history-list">' + event.sub_category_history.map(hist => {
                     const timeStr = new Date(hist.timestamp).toLocaleTimeString('zh-TW', { 
                         hour12: false, 
